@@ -1,0 +1,169 @@
+/* Estilo para la selecci&oacute;n de color */
+.flatpickr-day.selected {
+  background-color: #ff8200 !important;
+  color: white !important;
+}
+
+/* Estilo para el icono de calendario */
+.calendario-icono,
+.calendario-iconod,
+.calendario-iconoh {
+  background-color: #ff8200 !important;
+  color: #ffffff !important;
+}
+
+/* Estilo para la selecci&oacute;n de color */
+.flatpickr-day.selected {
+  background-color: #ff8200 !important;
+  color: white !important;
+}
+
+/*nav*/
+.dropdown-item.active,
+.dropdown-item:active {
+  color: #ffffff;
+  background-color: #ff8200 !important;
+}
+
+/*font normal de la tabla*/
+.font-normal {
+  font-weight: 400 !important;
+  color: #212529 !important;
+  font-size: 14px !important;
+}
+
+/*Estilos para la tabla*/
+table.dataTable thead th,
+table.dataTable thead td {
+  font-weight: 500 !important;
+  font-size: 0.85em !important;
+}
+
+/* Estilo para el bot&oacute;n personalizado */
+.btn-custom {
+  background-color: #ff8200 !important;
+  border-color: #ff8200 !important;
+}
+
+/* Estilo para el bot&oacute;n personalizado al hacer clic */
+.btn-custom:active,
+.btn-custom:focus,
+.btn-custom:hover {
+  background-color: #ff8200 !important;
+  border-color: #ff8200 !important;
+  box-shadow: none;
+}
+
+label {
+  font-weight: normal !important;
+}
+
+.form-check-input:checked {
+  background-color: #ff8200;
+  border-color: #ff8200;
+}
+
+/*margen select text*/
+.component-list-itda-drop__form .selectric .label {
+  margin-left: 10px !important;
+}
+
+/* Estilos adicionales para el botón de descarga */
+.download-btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #ff8200;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 0.25rem;
+}
+/*tamaño del header + logo*/
+.main-header__primary-nav,
+.main-header__logo {
+  height: 3em !important;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show,
+.navbar-nav a:hover,
+.navbar-nav a:focus {
+  color: #ffffff !important;
+}
+.navbar-expand-md .navbar-nav .nav-link {
+  color: #ffffff !important;
+}
+.section-breadcrumb__item.active {
+  color: #ff8200 !important;
+}
+
+.home-title__text {
+  color: #ff8200 !important;
+}
+
+.navbar-expand-md .navbar-nav .nav-link {
+  color: #ffffff !important;
+}
+
+/* Estilo para el bot&oacute;n personalizado al hacer clic */
+.btn-primary:active,
+.btn-primary:hover {
+  background-color: #ff8200 !important;
+  border-color: #ff8200 !important;
+  box-shadow: none;
+}
+
+.btn-primary:focus.online {
+  background-color: green !important;
+}
+.btn-primary:focus.pause {
+  background-color: yellow !important;
+  color: #000000;
+}
+.btn-primary:focus.offline {
+  background-color: red !important;
+}
+
+/*separacion del titulo*/
+.section-breadcrumb {
+  padding: 4em 0 0 !important;
+}
+
+/*styles de combos*/
+.form-control:focus {
+  border-color: #ff8200 !important;
+  box-shadow: 0 0 5px #ff8400a2 !important;
+}
+
+.custom-select option:hover {
+  background-color: #ff8200;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: #ff8200;
+}
+
+.bg-color-1 {
+  background-color: #ff0000;
+  color: #ffffff;
+}
+.bg-color-2 {
+  background-color: green;
+  color: #ffffff;
+}
+.bg-color-3 {
+  background-color: #ff8200;
+  color: #ffffff;
+}
+
+/* nuevo tramite */
+#textoMostrado {
+  display: none;
+}
+.fondo {
+  background-color: #e6e6e6;
+}
+
+.fondo p {
+  font-weight: 400;
+}

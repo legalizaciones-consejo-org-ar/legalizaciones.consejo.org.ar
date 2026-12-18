@@ -1,0 +1,45 @@
+@media (max-width: 575.98px) {
+  .col-md-6,
+  .col-md-4,
+  .col-md-2 {
+    padding-bottom: 15px !important;
+  }
+}
+.input-group-text,
+.input-group-prepend {
+  font: 500 1rem Rubik, sans-serif;
+}
+.table,
+.form-group,
+.custom-file,
+.form-control,
+.form-check-label,
+.custom-select {
+  font: 200 1rem Rubik, sans-serif;
+}
+.btn-outline-primary {
+  color: #464646;
+  background-color: transparent;
+  background-image: none;
+  border-color: #e6e6e6;
+  font: 500 1rem Rubik, sans-serif;
+  padding: 1rem 2rem;
+}
+.btn-outline-primary:hover {
+  color: #ffffff;
+  background-color: #ff8300;
+  border-color: #ff8300;
+  font: 500 1rem Rubik, sans-serif;
+  padding: 1em 2rem;
+}
+.split {
+  height: 20px;
+}
+/*   datepicker   */
+
+.input-group-addon {
+  width: 10% !important;
+}
+.datepicker > div {
+  display: inherit;
+}
